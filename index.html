@@ -7,25 +7,24 @@
   <meta name="description" content="Amy Huang — Ph.D. candidate in Economics at the University of Toronto. Economics of education and labor economics.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav>
+  <header class="site">
     <div class="wrap">
-      <a class="brand" href="index.html">Amy Huang</a>
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="cv.html">CV</a></li>
-      </ul>
+      <nav class="site">
+        <a href="index.html" class="active">Home</a>
+        <a href="research.html">Research</a>
+        <a href="cv.html">CV</a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
   <main>
-    <section class="hero">
-      <div class="wrap">
+    <div class="wrap">
+      <section class="hero">
         <div class="hero-media">
           <div class="portrait">
             <img src="photo.jpg" alt="Amy Huang">
@@ -40,10 +39,9 @@
           </div>
         </div>
         <div class="hero-text">
-          <h1>Welcome!</h1>
+          <h2>Welcome! I&rsquo;m Amy Huang.</h2>
           <p>
-            I am a fourth-year Ph.D. candidate in Economics at the
-            University of Toronto.
+            I am a fourth-year Ph.D. candidate in Economics at the University of Toronto.
           </p>
           <p>
             My research agenda lies primarily in the economics of education and labor
@@ -55,9 +53,14 @@
             <strong>Contact:</strong> ayue.huang(at)mail.utoronto.ca
           </p>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
+  <footer class="site">
+    <div class="wrap">&copy; <span id="yr"></span> Amy Huang</div>
+  </footer>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>

@@ -7,35 +7,40 @@
   <meta name="description" content="Curriculum vitae of Amy Huang.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav>
+  <header class="site">
     <div class="wrap">
-      <a class="brand" href="index.html">Amy Huang</a>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="cv.html" class="active">CV</a></li>
-      </ul>
+      <nav class="site">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="cv.html" class="active">CV</a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
   <main>
-    <section class="page">
-      <div class="wrap">
-        <h1 class="page-title">Curriculum Vitae</h1>
+    <div class="wrap">
+
+      <div class="rule-heading"><span class="bar"></span><h2>Curriculum Vitae</h2></div>
+
+      <div class="cv-wrap">
+        <p><a href="cv.pdf">Download CV (PDF) &rarr;</a></p>
         <iframe class="cv-embed"
                 src="cv.pdf"
                 title="Amy Huang — CV"></iframe>
-        <p class="cv-fallback">
-          <a href="cv.pdf">Open the CV in a new tab &rarr;</a>
-        </p>
       </div>
-    </section>
+
+    </div>
   </main>
 
+  <footer class="site">
+    <div class="wrap">&copy; <span id="yr"></span> Amy Huang</div>
+  </footer>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>

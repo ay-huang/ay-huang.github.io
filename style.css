@@ -1,12 +1,12 @@
 /* --- Amy Huang — academic site --- */
 
 :root {
-  --bg: #fbfaf7;
-  --ink: #1f1d1a;
-  --muted: #6a645b;
-  --rule: #d9d3c6;
-  --link: #5a3a1f;
-  --link-hover: #8a5a2a;
+  --bg: #fefbfc;
+  --ink: #241e20;
+  --muted: #b06a80;
+  --rule: #f0dfe3;
+  --link: #a8405e;
+  --link-hover: #c65a78;
   --max: 1120px;
 }
 
@@ -18,9 +18,9 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 17px;
-  line-height: 1.65;
+  font-family: 'Nunito Sans', system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 18.5px;
+  line-height: 1.7;
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -55,11 +55,11 @@ nav.site {
   flex-wrap: wrap;
   gap: 38px;
   row-gap: 10px;
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', system-ui, sans-serif;
   font-size: 13px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  font-weight: 400;
+  font-weight: 500;
 }
 
 nav.site a {
@@ -108,7 +108,7 @@ main { padding: 24px 0 72px; }
 .rule-heading h2 {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-weight: 400;
-  font-size: 34px;
+  font-size: 40px;
   letter-spacing: 0.01em;
   color: var(--muted);
   margin: 0;
@@ -184,7 +184,7 @@ main { padding: 24px 0 72px; }
 .hero-text h2 {
   font-family: 'Cormorant Garamond', Georgia, serif;
   font-weight: 400;
-  font-size: 34px;
+  font-size: 40px;
   margin: 0 0 18px;
   letter-spacing: 0.01em;
 }
@@ -194,7 +194,7 @@ main { padding: 24px 0 72px; }
 .hero-text .contact-line {
   margin-top: 26px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
 }
 
 /* --- Research --- */
@@ -210,7 +210,6 @@ main { padding: 24px 0 72px; }
 
 .paper .title {
   font-weight: 500;
-  font-size: 17px;
 }
 
 .paper .coauthor,

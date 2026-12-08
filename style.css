@@ -251,7 +251,7 @@ main { padding: 24px 0 72px; }
 .paper details > summary::-webkit-details-marker { display: none; }
 .paper details > summary::before {
   content: "▸";
-  font-size: 14px;
+  font-size: 18px;
   transition: transform 0.15s ease;
   display: inline-block;
 }
